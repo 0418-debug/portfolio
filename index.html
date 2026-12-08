@@ -1,0 +1,1609 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17191d">
+<meta name="description" content="王詩婷個人履歷與作品集，展示影音專案協作、內容企劃、攝影及工作經歷。">
+<title>王詩婷｜Personal Portfolio</title>
+
+<style>
+:root {
+  --bg: #17191d;
+  --bg2: #20242a;
+  --navy: #253c59;
+  --navy2: #304d6d;
+  --blue: #8da3bd;
+  --white: #f1f0ec;
+  --cream: #d9d4ca;
+  --muted: #b0b4ba;
+  --line: #41474f;
+  --accent: #b9a88e;
+  --content: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+body.menu-open,
+body.lightbox-open {
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button:focus-visible,
+a:focus-visible,
+.gallery-card:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.container {
+  width: min(var(--content), 88%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-heading {
+  margin-bottom: 45px;
+}
+
+.section-label {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  color: var(--white);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.section-heading p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Navigation */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(23, 25, 29, 0.96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+
+.nav-inner {
+  width: min(var(--content), 88%);
+  min-height: 72px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: var(--white);
+}
+
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--white);
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+/* Hero */
+
+.hero {
+  min-height: 650px;
+  padding: 85px 0;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(48,77,109,.24), transparent 35%),
+    var(--bg);
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.hero-text {
+  max-width: 580px;
+}
+
+.hero-tag {
+  display: inline-block;
+  margin-bottom: 25px;
+  padding: 7px 15px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  margin-bottom: 15px;
+  color: var(--white);
+  font-size: clamp(42px, 6vw, 66px);
+  font-weight: 500;
+  letter-spacing: 5px;
+  line-height: 1.3;
+}
+
+.hero-en {
+  margin-bottom: 28px;
+  color: var(--accent);
+  font-size: 13px;
+  letter-spacing: 4px;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 2;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 12px 27px;
+  border: 1px solid var(--blue);
+  color: var(--white);
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: all .3s ease;
+}
+
+.hero-button:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.hero-button.secondary {
+  border-color: var(--line);
+  color: var(--muted);
+}
+
+.hero-image-wrap {
+  position: relative;
+  max-width: 430px;
+  margin-left: auto;
+}
+
+.hero-image-wrap::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  right: -22px;
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--navy2);
+  z-index: 0;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--bg2);
+}
+
+/* Image fallback */
+
+.image-fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--bg2);
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.image-fallback.show {
+  display: flex;
+}
+
+/* Information strip */
+
+.info-strip {
+  background: var(--navy);
+  padding: 28px 0;
+}
+
+.info-strip-inner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.info-item {
+  text-align: center;
+}
+
+.info-item strong {
+  display: block;
+  color: var(--white);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.info-item span {
+  color: #c5cfda;
+  font-size: 12px;
+}
+
+/* About */
+
+.about-content {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.about-side {
+  padding: 30px;
+  background: var(--navy);
+  border-radius: 4px;
+}
+
+.about-side span {
+  display: block;
+  color: #c5cfda;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.about-side h3 {
+  margin-top: 12px;
+  color: var(--white);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.about-side p {
+  margin-top: 15px;
+  color: #c5cfda;
+  font-size: 13px;
+}
+
+.about-text p {
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 2.1;
+}
+
+/* Project Experience */
+
+.project-section {
+  background: var(--bg2);
+}
+
+.project-intro {
+  max-width: 760px;
+  margin-bottom: 35px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 2;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.project-card {
+  padding: 25px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  transition: border-color .3s ease;
+}
+
+.project-card:hover {
+  border-color: var(--blue);
+}
+
+.project-number {
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.project-card h3 {
+  margin-top: 10px;
+  color: var(--white);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.project-card p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Experience */
+
+.experience-list {
+  border-top: 1px solid var(--line);
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 35px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.experience-date {
+  color: var(--blue);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.experience-detail h3 {
+  margin-bottom: 10px;
+  color: var(--white);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.experience-detail p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* Skills */
+
+.skills-section {
+  background: var(--bg2);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  min-height: 180px;
+  padding: 28px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  transition: transform .3s ease, border-color .3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--blue);
+}
+
+.skill-number {
+  color: var(--blue);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.skill-card h3 {
+  margin: 15px 0 10px;
+  color: var(--white);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Video Projects */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.video-card {
+  overflow: hidden;
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  transition: transform .3s ease, border-color .3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--blue);
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #111;
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-preview {
+  display: block;
+  cursor: pointer;
+}
+
+.video-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.video-preview:hover img {
+  transform: scale(1.04);
+}
+
+.play-mark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  padding-left: 4px;
+  border-radius: 50%;
+  background: rgba(23, 25, 29, .82);
+  border: 1px solid rgba(255,255,255,.65);
+  color: #fff;
+  font-size: 22px;
+}
+
+.video-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #101317;
+  color: var(--white);
+  text-align: center;
+}
+
+.video-placeholder span {
+  color: var(--blue);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.video-placeholder a {
+  padding: 8px 18px;
+  border: 1px solid var(--blue);
+  color: var(--white);
+  font-size: 12px;
+}
+
+.video-info {
+  padding: 20px 22px;
+}
+
+.video-number {
+  display: block;
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.video-info h3 {
+  margin-top: 8px;
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.video-info p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.video-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--blue);
+  font-size: 12px;
+  border-bottom: 1px solid var(--blue);
+}
+
+/* Gallery */
+
+.gallery-section {
+  background: var(--bg2);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  cursor: zoom-in;
+}
+
+.gallery-image-wrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.gallery-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.gallery-card:hover .gallery-image {
+  transform: scale(1.05);
+}
+
+/* Lightbox */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: rgba(10, 12, 16, .96);
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox-content {
+  width: min(100%, 1100px);
+  max-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-image {
+  max-width: 100%;
+  max-height: 85vh;
+  object-fit: contain;
+  user-select: none;
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 50%;
+  background: rgba(23,25,29,.8);
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.lightbox-close {
+  top: 22px;
+  right: 22px;
+}
+
+.lightbox-prev {
+  left: 25px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-next {
+  right: 25px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Learning */
+
+.learning-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 32px;
+  background: var(--bg2);
+  border: 1px solid var(--line);
+}
+
+.learning-year {
+  min-width: 100px;
+  color: var(--blue);
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.learning-detail h3 {
+  margin-bottom: 7px;
+  color: var(--white);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.learning-detail p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.certificate-tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: var(--cream);
+  font-size: 11px;
+}
+
+/* Contact */
+
+.contact-section {
+  padding: 110px 0;
+  text-align: center;
+  background:
+    radial-gradient(circle at center, rgba(48,77,109,.25), transparent 55%),
+    var(--bg);
+}
+
+.contact-section .section-heading {
+  margin-bottom: 25px;
+}
+
+.contact-intro {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 25px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--blue);
+  color: var(--white);
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.contact-email:hover {
+  color: var(--blue);
+}
+
+/* Footer */
+
+footer {
+  padding: 25px 0;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .nav-links {
+    gap: 13px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .hero-inner {
+    gap: 45px;
+  }
+
+  .about-content {
+    gap: 40px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+
+  .nav-inner {
+    min-height: 68px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 6%;
+    background: var(--bg2);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 13px 5px;
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 65px 0;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .hero-image-wrap {
+    width: 85%;
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .info-strip-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .video-grid,
+  .gallery-grid,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox {
+    padding: 15px;
+  }
+
+  .lightbox-image {
+    max-height: 78vh;
+  }
+
+  .lightbox-close {
+    top: 12px;
+    right: 12px;
+  }
+
+  .lightbox-prev {
+    left: 8px;
+  }
+
+  .lightbox-next {
+    right: 8px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 70px 0;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px;
+  }
+
+  .contact-section {
+    padding: 80px 0;
+  }
+
+  .contact-email {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">王詩婷</a>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="開啟導覽選單"
+      aria-expanded="false"
+      aria-controls="navLinks"
+    >☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">關於我</a></li>
+      <li><a href="#video">影音作品</a></li>
+      <li><a href="#project">專案經驗</a></li>
+      <li><a href="#experience">工作經歷</a></li>
+      <li><a href="#skills">技能</a></li>
+      <li><a href="#gallery">攝影</a></li>
+      <li><a href="#learning">學習與證照</a></li>
+      <li><a href="#contact">聯絡</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="home">
+  <div class="container hero-inner">
+
+    <div class="hero-text">
+      <span class="hero-tag">個人作品集</span>
+
+      <h1>王詩婷</h1>
+
+      <p class="hero-en">內容・影音・攝影</p>
+
+      <p class="hero-description">
+        喜歡與人交流，也喜歡接觸不同領域。
+        從服務工作到影音製作，持續累積經驗，
+        在每一次的實作中尋找新的想法與可能。
+      </p>
+
+      <div class="hero-actions">
+        <a href="#video" class="hero-button">觀看影音作品 ↗</a>
+        <a href="#about" class="hero-button secondary">認識我</a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap">
+      <img
+        src="./images/profile.jpg"
+        alt="王詩婷個人形象照"
+        class="hero-image"
+        fetchpriority="high"
+        onerror="this.style.display='none';this.nextElementSibling.classList.add('show');"
+      >
+      <div class="image-fallback">
+        找不到 images/profile.jpg<br>
+        請確認圖片檔案及資料夾位置
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- Information Strip -->
+<section class="info-strip">
+  <div class="container info-strip-inner">
+    <div class="info-item">
+      <strong>Content</strong>
+      <span>內容企劃與文案</span>
+    </div>
+
+    <div class="info-item">
+      <strong>Video</strong>
+      <span>影音專案協作</span>
+    </div>
+
+    <div class="info-item">
+      <strong>Photography</strong>
+      <span>攝影練習</span>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">01 / 關於我</span>
+      <h2>關於我</h2>
+      <p>關於我</p>
+    </div>
+
+    <div class="about-content">
+      <div class="about-side">
+        <span>HELLO, I'M</span>
+        <h3>王詩婷</h3>
+        <p>
+          喜歡交流、保持好奇，
+          持續探索不同領域的可能。
+        </p>
+      </div>
+
+      <div class="about-text">
+        <p>
+          個性外向、主動，喜歡與人交流，也樂於在團隊討論中帶動氣氛。
+          對新事物充滿好奇，喜歡接觸不同領域，並從中尋找新的想法與靈感。
+        </p>
+
+        <p>
+          過去有多年餐飲與零售服務業的工作經驗，
+          近年開始接觸短影音製作，曾參與政府標案相關影音專案，
+          協助腳本發想、現場拍攝及拍攝對象聯繫與協調。
+        </p>
+
+        <p>
+          2026 年完成勞動部泰山職訓場「數位影音設計與行銷」課程，
+          並取得攝影丙級證照。
+          希望持續累積影音製作與行銷相關經驗，
+          在實際參與專案的過程中學習、成長。
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Video Projects -->
+<section class="section" id="video">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">02 / 影音作品</span>
+      <h2>影音作品</h2>
+      <p>影音作品集｜影像紀錄與創作</p>
+    </div>
+
+    <div class="video-grid">
+
+      <article class="video-card">
+        <a class="video-frame video-preview" href="https://youtu.be/fx-lLEfD5L8" target="_blank" rel="noopener noreferrer" aria-label="開啟影音作品一">
+          <img src="https://img.youtube.com/vi/fx-lLEfD5L8/hqdefault.jpg" alt="影音作品一影片封面" loading="lazy">
+          <span class="play-mark" aria-hidden="true">▶</span>
+        </a>
+
+        <div class="video-info">
+          <span class="video-number">作品 01</span>
+          <h3>影音作品一</h3>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-frame video-preview" href="https://youtu.be/-th1CjOdPS4" target="_blank" rel="noopener noreferrer" aria-label="開啟影音作品二">
+          <img src="https://img.youtube.com/vi/-th1CjOdPS4/hqdefault.jpg" alt="影音作品二影片封面" loading="lazy">
+          <span class="play-mark" aria-hidden="true">▶</span>
+        </a>
+
+        <div class="video-info">
+          <span class="video-number">作品 02</span>
+          <h3>影音作品二</h3>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <div class="video-placeholder">
+            <span>作品 03</span>
+            <a
+              href="https://www.facebook.com/reel/781356347925268"
+              target="_blank"
+              rel="noopener noreferrer"
+            >前往觀看 Facebook Reel ↗</a>
+          </div>
+        </div>
+
+        <div class="video-info">
+          <span class="video-number">作品 03</span>
+          <h3>影音作品三</h3>
+          <a
+            class="video-link"
+            href="https://www.facebook.com/reel/781356347925268"
+            target="_blank"
+            rel="noopener noreferrer"
+          >開啟影片 ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Project Experience -->
+<section class="section project-section" id="project">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">03 / 專案經驗</span>
+      <h2>專案經驗</h2>
+      <p>影音專案參與經驗</p>
+    </div>
+
+    <p class="project-intro">
+      曾參與政府機關相關影音專案，
+      配合專案需求協助前期聯繫、內容發想與拍攝現場執行，
+      參與不同階段的工作流程。
+    </p>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <span class="project-number">01 / 時程安排</span>
+        <h3>檔期敲定</h3>
+        <p>協助確認拍攝日期、時程安排及相關人員時間。</p>
+      </article>
+
+      <article class="project-card">
+        <span class="project-number">02 / 溝通聯繫</span>
+        <h3>機關溝通</h3>
+        <p>與機關窗口聯繫，協助溝通拍攝需求及相關事項。</p>
+      </article>
+
+      <article class="project-card">
+        <span class="project-number">03 / 腳本發想</span>
+        <h3>腳本發想</h3>
+        <p>參與影音內容討論與腳本構想，協助整理拍攝方向。</p>
+      </article>
+
+      <article class="project-card">
+        <span class="project-number">04 / 現場協助</span>
+        <h3>現場協助</h3>
+        <p>支援拍攝現場工作，配合專案需求協助執行。</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Work Experience -->
+<section class="section" id="experience">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">04 / 工作經歷</span>
+      <h2>工作經歷</h2>
+      <p>工作經歷</p>
+    </div>
+
+    <div class="experience-list">
+
+      <article class="experience-item">
+        <div class="experience-date">社群內容</div>
+        <div class="experience-detail">
+          <h3>社群內容編輯</h3>
+          <p>
+            協助社群貼文規劃、文案撰寫及內容整理，
+            依照不同主題進行素材安排與溝通。
+          </p>
+        </div>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-date">影音專案</div>
+        <div class="experience-detail">
+          <h3>影音專案執行協助</h3>
+          <p>
+            參與政府機關相關影音專案，
+            協助拍攝檔期安排、機關窗口溝通、
+            腳本發想及現場拍攝支援。
+          </p>
+        </div>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-date">服務業</div>
+        <div class="experience-detail">
+          <h3>餐飲與零售服務</h3>
+          <p>
+            累積多年第一線服務經驗，
+            熟悉顧客溝通、現場應對、團隊合作與工作流程。
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section skills-section" id="skills">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">05 / 技能</span>
+      <h2>技能</h2>
+      <p>接觸的領域與技能</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <article class="skill-card">
+        <span class="skill-number">01 / 內容</span>
+        <h3>內容企劃</h3>
+        <p>社群內容發想、文案撰寫、主題整理與內容規劃。</p>
+      </article>
+
+      <article class="skill-card">
+        <span class="skill-number">02 / 影音</span>
+        <h3>影音製作協作</h3>
+        <p>短影音腳本發想、拍攝現場協助、影音專案執行支援。</p>
+      </article>
+
+      <article class="skill-card">
+        <span class="skill-number">03 / 攝影</span>
+        <h3>攝影練習</h3>
+        <p>接觸攝影基礎，透過課程與日常練習熟悉拍攝方式。</p>
+      </article>
+
+      <article class="skill-card">
+        <span class="skill-number">04 / 溝通</span>
+        <h3>溝通協調</h3>
+        <p>拍攝對象聯繫、機關窗口溝通、團隊合作與現場協調。</p>
+      </article>
+
+      <article class="skill-card">
+        <span class="skill-number">05 / 服務</span>
+        <h3>服務與應對</h3>
+        <p>顧客服務、現場應變、工作流程執行與團隊配合。</p>
+      </article>
+
+      <article class="skill-card">
+        <span class="skill-number">06 / 學習</span>
+        <h3>持續學習</h3>
+        <p>持續接觸新的工具與領域，透過實作累積經驗。</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Photography Gallery -->
+<section class="section gallery-section" id="gallery">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">06 / 攝影</span>
+      <h2>攝影</h2>
+      <p>攝影作品</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-card" tabindex="0" role="button" aria-label="放大檢視照片一" data-index="0">
+        <div class="gallery-image-wrap">
+          <img
+            src="./images/001.jpg"
+            alt="攝影作品一"
+            class="gallery-image"
+            loading="lazy"
+            onerror="this.style.display='none';this.nextElementSibling.classList.add('show');"
+          >
+          <div class="image-fallback">找不到 images/001.jpg</div>
+        </div>
+      </div>
+
+      <div class="gallery-card" tabindex="0" role="button" aria-label="放大檢視照片二" data-index="1">
+        <div class="gallery-image-wrap">
+          <img
+            src="./images/002.jpg"
+            alt="攝影作品二"
+            class="gallery-image"
+            loading="lazy"
+            onerror="this.style.display='none';this.nextElementSibling.classList.add('show');"
+          >
+          <div class="image-fallback">找不到 images/002.jpg</div>
+        </div>
+      </div>
+
+      <div class="gallery-card" tabindex="0" role="button" aria-label="放大檢視照片三" data-index="2">
+        <div class="gallery-image-wrap">
+          <img
+            src="./images/003.jpg"
+            alt="攝影作品三"
+            class="gallery-image"
+            loading="lazy"
+            onerror="this.style.display='none';this.nextElementSibling.classList.add('show');"
+          >
+          <div class="image-fallback">找不到 images/003.jpg</div>
+        </div>
+      </div>
+
+      <div class="gallery-card" tabindex="0" role="button" aria-label="放大檢視照片四" data-index="3">
+        <div class="gallery-image-wrap">
+          <img
+            src="./images/004.jpg"
+            alt="攝影作品四"
+            class="gallery-image"
+            loading="lazy"
+            onerror="this.style.display='none';this.nextElementSibling.classList.add('show');"
+          >
+          <div class="image-fallback">找不到 images/004.jpg</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="照片放大檢視" aria-hidden="true">
+
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="關閉照片">×</button>
+
+  <button class="lightbox-prev" id="lightboxPrev" type="button" aria-label="上一張照片">‹</button>
+
+  <div class="lightbox-content">
+    <img src="" alt="" class="lightbox-image" id="lightboxImage">
+  </div>
+
+  <button class="lightbox-next" id="lightboxNext" type="button" aria-label="下一張照片">›</button>
+
+</div>
+
+<!-- Learning -->
+<section class="section" id="learning">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">07 / 學習與證照</span>
+      <h2>學習與證照</h2>
+      <p>學習經歷與專業證照</p>
+    </div>
+
+    <div class="learning-card">
+      <div class="learning-year">2026</div>
+
+      <div class="learning-detail">
+        <h3>數位影音設計與行銷</h3>
+        <p>勞動部泰山職訓場</p>
+        <span class="certificate-tag">攝影丙級證照</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-section" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">08 / 聯絡</span>
+      <h2>聯絡方式</h2>
+      <p>聯絡方式</p>
+    </div>
+
+    <p class="contact-intro">
+      如果你對我的經歷或作品有興趣，歡迎透過 Email 與我聯繫。
+    </p>
+
+    <a href="mailto:s9205540418@gmail.com" class="contact-email">
+      s9205540418@gmail.com
+    </a>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p>© 2026 王詩婷｜個人作品集</p>
+  </div>
+</footer>
+
+<script>
+/* Mobile Navigation */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+function closeMenu() {
+  navLinks.classList.remove("active");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "開啟導覽選單");
+  menuToggle.textContent = "☰";
+  document.body.classList.remove("menu-open");
+}
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("active");
+
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "關閉導覽選單" : "開啟導覽選單"
+  );
+
+  menuToggle.textContent = isOpen ? "×" : "☰";
+  document.body.classList.toggle("menu-open", isOpen);
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", closeMenu);
+});
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 760) closeMenu();
+});
+
+/* Gallery Lightbox */
+
+const galleryCards = document.querySelectorAll(".gallery-card");
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+
+const lightboxClose = document.getElementById("lightboxClose");
+const lightboxPrev = document.getElementById("lightboxPrev");
+const lightboxNext = document.getElementById("lightboxNext");
+
+const galleryImages = [
+  "./images/001.jpg",
+  "./images/002.jpg",
+  "./images/003.jpg",
+  "./images/004.jpg"
+];
+
+let currentImageIndex = 0;
+let previousFocus = null;
+
+function updateLightbox() {
+  lightboxImage.src = galleryImages[currentImageIndex];
+  lightboxImage.alt = `攝影作品 ${currentImageIndex + 1}`;
+}
+
+function openLightbox(index) {
+  currentImageIndex = index;
+  previousFocus = document.activeElement;
+
+  updateLightbox();
+
+  lightbox.classList.add("active");
+  lightbox.setAttribute("aria-hidden", "false");
+  document.body.classList.add("lightbox-open");
+
+  lightboxClose.focus();
+}
+
+function closeLightbox() {
+  lightbox.classList.remove("active");
+  lightbox.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("lightbox-open");
+
+  lightboxImage.src = "";
+
+  if (previousFocus) previousFocus.focus();
+}
+
+function changeImage(direction) {
+  currentImageIndex =
+    (currentImageIndex + direction + galleryImages.length)
+    % galleryImages.length;
+
+  updateLightbox();
+}
+
+galleryCards.forEach(card => {
+  const index = Number(card.dataset.index);
+
+  card.addEventListener("click", () => openLightbox(index));
+
+  card.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openLightbox(index);
+    }
+  });
+});
+
+lightboxClose.addEventListener("click", closeLightbox);
+
+lightboxPrev.addEventListener("click", () => changeImage(-1));
+lightboxNext.addEventListener("click", () => changeImage(1));
+
+lightbox.addEventListener("click", event => {
+  if (event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener("keydown", event => {
+  if (lightbox.classList.contains("active")) {
+    if (event.key === "Escape") closeLightbox();
+    if (event.key === "ArrowLeft") changeImage(-1);
+    if (event.key === "ArrowRight") changeImage(1);
+  } else if (event.key === "Escape") {
+    closeMenu();
+  }
+});
+
+/* Mobile Swipe */
+
+let touchStartX = 0;
+let touchStartY = 0;
+
+lightbox.addEventListener("touchstart", event => {
+  if (!lightbox.classList.contains("active")) return;
+
+  touchStartX = event.changedTouches[0].clientX;
+  touchStartY = event.changedTouches[0].clientY;
+}, { passive: true });
+
+lightbox.addEventListener("touchend", event => {
+  if (!lightbox.classList.contains("active")) return;
+
+  const endX = event.changedTouches[0].clientX;
+  const endY = event.changedTouches[0].clientY;
+
+  const diffX = endX - touchStartX;
+  const diffY = endY - touchStartY;
+
+  if (Math.abs(diffX) > 55 && Math.abs(diffX) > Math.abs(diffY)) {
+    changeImage(diffX > 0 ? -1 : 1);
+  }
+}, { passive: true });
+</script>
+
+</body>
+</html>
